@@ -1,0 +1,35 @@
+{
+    "name": "chapa_integration",
+    "short_name": "chapa_integration",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#0175C2",
+    "theme_color": "#0175C2",
+    "description": "My first Chapa Payment Integration with flutter app. Let's dive to new thing here. I don't know how to do, but I know one day I'm gonna do it. let's challenge my self. Boom! I will do it. This project is started Aug 03(Sat 11:44). I started with no motivation; but with event driven. Believe me I'm gonna do it.",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}
